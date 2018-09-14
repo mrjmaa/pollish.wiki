@@ -13,9 +13,11 @@
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/205c14290384c355455b3d9d48691d8c-full.png)
 # SISSE LOGITUD KASUTAJA VAATED
 ## Home vaade
-![](https://imggmi.com/uploaded/2018/9/14/3843aa70c84c8b3826f255905fd38c06-full.png.html)
+![](https://cdn1.imggmi.com/uploads/2018/9/14/4d008f666a42f94eb6f65f7344803c9a-full.png)
 ## Nupu "JOIN" vajutamisel avanev vaade
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/67c0641850e5da608af91b7da0c2e8e1-full.png)
+## Nupu "VOTE" vajutamisel avanev vaade
+![](https://cdn1.imggmi.com/uploads/2018/9/14/54b9be49c544a1cb0f14bf3c5c249c2d-full.png)
 ## Nupu "LANGUAGE" vajutamisel avanev vaade
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/29042528256e4beea8b0ed473aa1a8b9-full.png)
 ## Nupu "STATS" vajutamisel avanev vaade
@@ -27,3 +29,6 @@
 ## Nupu "EXISTING POLLS" vajutamisel avanev vaade
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/ca1e1696f30ad083fcbd2c99072d4b50-full.png)
 ## Nupu "CREATE POLL" vajutamisel avanev vaade
+![](https://cdn1.imggmi.com/uploads/2018/9/14/0bf5ed452f8275283d9727dab63d043b-full.png)
+## Nupu "CREATE" vajutamisel avanev vaade
+![](https://cdn1.imggmi.com/uploads/2018/9/14/df35bf366ba0e3a45b1e4e65d5a3753a-full.png)
