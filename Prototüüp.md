@@ -5,8 +5,10 @@
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/335baef9760f91974d95c5cfd243a0b6-full.png)
 ## Nupu "STATS" vajutamisel avanev vaade
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/e1620c254949b34f2b7cf31ee209fb30-full.png)
-## Nupu "JOIN" vajutamisel avanev vaade
+## Nupu "JOIN" vajutamisel avanev vaade (eksisteeriva id sisestamisel)
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/4448b13dcc6516979cc15ec3dbb28182-full.png)
+## Nupu "JOIN" vajutamisel avanev vaade (mitteeksisteeriva id sisestamisel)
+![](https://cdn1.imggmi.com/uploads/2018/9/14/7046139ac3e20d137c249178bfa51956-full.png)
 ## Nupu "VOTE" vajutamisel avanev vaade
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/ca280aeb1bd4b8b940e0085d30c671a9-full.png)
 ## Nupu "CONNECT TO FACEBOOK" vajutamisel avanev vaade
@@ -15,8 +17,10 @@
 # SISSE LOGITUD KASUTAJA VAATED
 ## Home vaade (avaneb ka nupu "LOGO" vajutamisel)
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/4d008f666a42f94eb6f65f7344803c9a-full.png)
-## Nupu "JOIN" vajutamisel avanev vaade
+## Nupu "JOIN" vajutamisel avanev vaade (eksisteeriva id sisestamisel)
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/67c0641850e5da608af91b7da0c2e8e1-full.png)
+## Nupu "JOIN" vajutamisel avanev vaade (mitteeksisteeriva id sisestamisel)
+![](https://cdn1.imggmi.com/uploads/2018/9/14/0317e213c064da968ee0adc0109d62cc-full.png)
 ## Nupu "VOTE" vajutamisel avanev vaade
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/54b9be49c544a1cb0f14bf3c5c249c2d-full.png)
 ## Nupu "LANGUAGE" vajutamisel avanev vaade
