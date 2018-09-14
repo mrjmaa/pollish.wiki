@@ -6,7 +6,7 @@
 ## Nupu "STATS" vajutamisel avanev vaade
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/e1620c254949b34f2b7cf31ee209fb30-full.png)
 ## Nupu "JOIN" vajutamisel avanev vaade
-![](https://imggmi.com/full/2018/9/14/2ea4926aecf7662bf82f277732bb816e-full.png.html)
+![](https://cdn1.imggmi.com/uploads/2018/9/14/4448b13dcc6516979cc15ec3dbb28182-full.png)
 ## Nupu "VOTE" vajutamisel avanev vaade
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/ca280aeb1bd4b8b940e0085d30c671a9-full.png)
 ## Nupu "CONNECT TO FACEBOOK" vajutamisel avanev vaade
