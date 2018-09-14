@@ -1,5 +1,5 @@
 # SISSE LOGIMATA KASUTAJA VAATED
-## Home vaade 
+## Home vaade (avaneb ka nupu "LOGO" vajutamisel)
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/45dc3973d4acb1b0b9c2afe505459af0-full.png)
 ## Nupu "LANGUAGE" vajutamisel avanev vaade
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/335baef9760f91974d95c5cfd243a0b6-full.png)
@@ -11,8 +11,9 @@
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/ca280aeb1bd4b8b940e0085d30c671a9-full.png)
 ## Nupu "CONNECT TO FACEBOOK" vajutamisel avanev vaade
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/205c14290384c355455b3d9d48691d8c-full.png)
+## Nupu "LOG IN" vajutamisel avaneb sisse logitud kasutaja Home vaade
 # SISSE LOGITUD KASUTAJA VAATED
-## Home vaade
+## Home vaade (avaneb ka nupu "LOGO" vajutamisel)
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/4d008f666a42f94eb6f65f7344803c9a-full.png)
 ## Nupu "JOIN" vajutamisel avanev vaade
 ![](https://cdn1.imggmi.com/uploads/2018/9/14/67c0641850e5da608af91b7da0c2e8e1-full.png)
